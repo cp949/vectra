@@ -11,7 +11,7 @@
 ## 개발 환경
 
 - Node.js `>=24.18.0`
-- pnpm `10.17.1`
+- pnpm `12.26.0`
 
 ```sh
 pnpm install
