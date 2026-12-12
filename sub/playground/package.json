@@ -26,7 +26,7 @@
     "react-dom": ">=19"
   },
   "dependencies": {
-    "@cp949/console-feed": "3.7.5",
+    "@cp949/console-feed": "3.7.6",
     "@cp949/react-highlight-words": "^0.1.2",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
@@ -42,11 +42,11 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "esbuild": "0.28.2",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
-    "tsdown": "^0.23.8",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "tsdown": "^0.23.10",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^5.1.2"
   }
 }
